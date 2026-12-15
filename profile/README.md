@@ -51,4 +51,4 @@ To get started:
 
 ## 🔐 Security
 
-If you discover a security vulnerability, please refer to our [Security and Disclosure Policy](https://github.com/podman-container-tools/container-libs/blob/main/SECURITY.md) for reporting procedures.
+If you discover a security vulnerability, please refer to our [Security and Disclosure Policy](https://github.com/podman-container-tools/community/blob/main/SECURITY.md) for reporting procedures.
